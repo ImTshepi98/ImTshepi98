@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science Honours student with a background in Physical Sciences, interested in using data analytics, business intelligence and technology to solve practical business problems.
+I'm a Computer Science Honours Graduand with a background in Physical Sciences, interested in using data analytics, business intelligence and technology to solve practical business problems.
 
 My approach combines **data analysis, SQL querying, Python-based data processing and interactive visualisation** to transform raw datasets into actionable insights.
 
