@@ -178,4 +178,76 @@ This project analyses **2,500 public Google Play reviews across five anonymised 
 
 <img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++"/>
 
-`Python` · `C
+`Python` · `C++` · `Pandas` · `NumPy` · `SQLAlchemy` · `PyMySQL` · `PyTorch`
+
+### 🗄️ Databases & Data Engineering
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,docker" alt="MySQL, PostgreSQL and Docker"/>
+
+`SQL` · `MySQL` · `PostgreSQL` · `Relational Schema Design` · `CTEs` · `Window Functions` · `Data Processing`
+
+### 📈 Business Intelligence & Data Visualisation
+
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
+
+`DAX` · `Power Query` · `KPI Development` · `Exploratory Data Analysis` · `Data Visualisation` · `Matplotlib` · `Dashboard Development`
+
+### 🧠 NLP & Statistical Analysis
+
+`VADER Sentiment Analysis` · `TF-IDF` · `Topic Modelling (NMF)` · `Kruskal-Wallis Tests` · `Permutation Testing` · `Bootstrap Confidence Intervals` · `Wilson Confidence Intervals`
+
+### ☁️ Cloud & Development Tools
+
+<img src="https://skillicons.dev/icons?i=azure,git,github,linux,vscode" alt="Azure, Git, GitHub, Linux and VS Code"/>
+
+`Microsoft Azure (DP-900)` · `Docker` · `Git` · `GitHub` · `Linux` · `VS Code` · `LaTeX`
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ImTshepi98&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ImTshepi98&layout=compact&theme=transparent&hide_border=true" alt="Most used programming languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ImTshepi98&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 🌱 Currently Exploring
+
+- 📊 Developing end-to-end analytics projects using transactional, customer-feedback and public-sector datasets.
+- 🧠 Strengthening my skills in statistical analysis, NLP, customer segmentation and data-driven decision-making.
+- 📈 Building executive-ready Power BI and Streamlit dashboards with clear KPI storytelling.
+- ☁️ Expanding my knowledge of cloud platforms and data engineering.
+
+---
+
+<div align="center">
+
+## 🤝 Let's Connect
+
+**Interested in data analytics, business intelligence and turning data into meaningful business decisions?**
+
+<a href="mailto:masterts.lewele98@gmail.com">
+  <img src="https://img.shields.io/badge/Email%20Me-2E9EF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/>
+</a>
+<a href="https://github.com/ImTshepi98">
+  <img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+</a>
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=15&pause=1500&color=2E9EF7&center=true&vCenter=true&width=500&lines=Always+Learning.+Always+Building.;Turning+Data+into+Insights.;Building+Solutions+That+Matter." alt="Animated closing message"/>
+
+</div>
