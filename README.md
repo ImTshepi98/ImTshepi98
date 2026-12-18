@@ -8,18 +8,10 @@
 
 <br/>
 
-<a href="mailto:masterts.lewele98@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-2E9EF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/ImTshepi98/customer-shopping-behavior-analysis">
-  <img src="https://img.shields.io/badge/Featured%20Project-Retail%20Analytics-10B981?style=for-the-badge&logo=powerbi&logoColor=white" alt="Retail Analytics Project"/>
-</a>
-<a href="https://github.com/ImTshepi98/sa-banking-sentiment">
-  <img src="https://img.shields.io/badge/Featured%20Project-Banking%20Analytics-F97316?style=for-the-badge&logo=python&logoColor=white" alt="Banking Analytics Project"/>
-</a>
-<a href="https://sa-banking-sentiment-analysis.streamlit.app">
-  <img src="https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Streamlit Dashboard"/>
-</a>
+<a href="mailto:masterts.lewele98@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-2E9EF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/ImTshepi98/customer-shopping-behavior-analysis"><img src="https://img.shields.io/badge/Featured%20Project-Retail%20Analytics-10B981?style=for-the-badge&logo=powerbi&logoColor=white" alt="Retail Analytics Project"/></a>
+<a href="https://github.com/ImTshepi98/sa-banking-sentiment"><img src="https://img.shields.io/badge/Featured%20Project-Banking%20Analytics-F97316?style=for-the-badge&logo=python&logoColor=white" alt="Banking Analytics Project"/></a>
+<a href="https://sa-banking-sentiment-analysis.streamlit.app"><img src="https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Streamlit Dashboard"/></a>
 
 </div>
 
@@ -47,10 +39,12 @@ My goal is to bridge the gap between technical data analysis and practical busin
 
 **End-to-End Retail Analytics & Business Intelligence Pipeline**
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
 
 An end-to-end retail analytics project examining **3,900 transactions** to understand customer purchasing behaviour, promotional effectiveness and loyalty programme opportunities.
 
@@ -95,9 +89,7 @@ An end-to-end retail analytics project examining **3,900 transactions** to under
 
 <div align="center">
 
-<a href="https://github.com/ImTshepi98/customer-shopping-behavior-analysis">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View retail analytics project"/>
-</a>
+<a href="https://github.com/ImTshepi98/customer-shopping-behavior-analysis"><img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View retail analytics project"/></a>
 
 </div>
 
@@ -107,11 +99,13 @@ An end-to-end retail analytics project examining **3,900 transactions** to under
 
 **Customer Review Analytics, Natural Language Processing & Statistical Analysis**
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
 <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</p>
 
 What can customer reviews reveal about the strengths and weaknesses of South Africa's mobile banking apps?
 
@@ -161,12 +155,8 @@ This project analyses **2,500 public Google Play reviews across five anonymised 
 
 <div align="center">
 
-<a href="https://sa-banking-sentiment-analysis.streamlit.app">
-  <img src="https://img.shields.io/badge/OPEN%20LIVE%20DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open live Streamlit dashboard"/>
-</a>
-<a href="https://github.com/ImTshepi98/sa-banking-sentiment">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View banking analytics project"/>
-</a>
+<a href="https://sa-banking-sentiment-analysis.streamlit.app"><img src="https://img.shields.io/badge/OPEN%20LIVE%20DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open live Streamlit dashboard"/></a>
+<a href="https://github.com/ImTshepi98/sa-banking-sentiment"><img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View banking analytics project"/></a>
 
 </div>
 
@@ -239,12 +229,8 @@ This project analyses **2,500 public Google Play reviews across five anonymised 
 
 **Interested in data analytics, business intelligence and turning data into meaningful business decisions?**
 
-<a href="mailto:masterts.lewele98@gmail.com">
-  <img src="https://img.shields.io/badge/Email%20Me-2E9EF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/>
-</a>
-<a href="https://github.com/ImTshepi98">
-  <img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
-</a>
+<a href="mailto:masterts.lewele98@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-2E9EF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
+<a href="https://github.com/ImTshepi98"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
 
 <br/>
 
