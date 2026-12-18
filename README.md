@@ -4,7 +4,7 @@
 
 ### 📊 Data Analyst | Business Intelligence | Data & Analytics
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2E9EF7&center=true&vCenter=true&width=700&lines=Transforming+Raw+Data+into+Business+Insights;Building+Interactive+Power+BI+Dashboards;SQL+%7C+Python+%7C+Power+BI;Turning+Data+into+Commercial+Decisions;BSc+Honours+Computer+Science+%7C+SPU" alt="Animated typing introduction"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2E9EF7&center=true&vCenter=true&width=700&lines=Transforming+Raw+Data+into+Business+Insights;Building+Interactive+Power+BI+Dashboards;SQL+%7C+Python+%7C+Power+BI+%7C+Streamlit;Turning+Data+into+Commercial+Decisions;BSc+Honours+Computer+Science+%7C+SPU" alt="Animated typing introduction"/>
 
 <br/>
 
@@ -15,7 +15,13 @@
   <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://github.com/ImTshepi98/customer-shopping-behavior-analysis">
-  <img src="https://img.shields.io/badge/Featured%20Project-Retail%20Analytics-10B981?style=for-the-badge&logo=powerbi&logoColor=white" alt="Featured Project"/>
+  <img src="https://img.shields.io/badge/Featured%20Project-Retail%20Analytics-10B981?style=for-the-badge&logo=powerbi&logoColor=white" alt="Featured Project: Retail Analytics"/>
+</a>
+<a href="https://github.com/ImTshepi98/sa-banking-sentiment">
+  <img src="https://img.shields.io/badge/Featured%20Project-Banking%20NLP-F97316?style=for-the-badge&logo=python&logoColor=white" alt="Featured Project: Banking Sentiment Analysis"/>
+</a>
+<a href="https://sa-banking-sentiment-analysis.streamlit.app">
+  <img src="https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Streamlit dashboard"/>
 </a>
 
 </div>
@@ -36,13 +42,16 @@ My approach combines **data analysis, SQL querying, Python-based data processing
 
 ---
 
-## 📊 Featured Project
+## 📊 Featured Projects
 
 ### 🛍️ [Customer Shopping Behavior & Loyalty Analytics](https://github.com/ImTshepi98/customer-shopping-behavior-analysis)
 
 **End-to-End Retail Analytics & Business Intelligence Pipeline**
 
-`Python` · `MySQL` · `Power BI` · `Excel`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
 
 Investigating customer purchasing behaviour, promotional effectiveness and loyalty programme opportunities using 3,900 retail transactions.
 
@@ -90,6 +99,69 @@ Investigating customer purchasing behaviour, promotional effectiveness and loyal
 
 ---
 
+### 🏦 [South African Mobile Banking Competitive Benchmarking](https://github.com/ImTshepi98/sa-banking-sentiment)
+
+**End-to-End Customer Review Analytics, NLP & Statistical Analysis Pipeline**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+
+Imagine a new challenger bank preparing to launch in South Africa. This project turns 2,500 public Google Play reviews across five anonymised banking cohorts into a launch playbook: where competitors are strong, where their apps fail customers, and what quality targets to set before going live.
+
+<div align="center">
+
+**📺 End-to-End Pipeline**
+
+<img src="https://raw.githubusercontent.com/ImTshepi98/sa-banking-sentiment/main/docs/images/project_outline.gif" width="100%" alt="Animated overview of the banking sentiment analytics pipeline"/>
+
+</div>
+
+**🔎 Key Business Insights**
+
+| Metric | Finding |
+|:---|---:|
+| 💬 Reviews Analysed | **2,500 (5 cohorts × 500)** |
+| ⭐ Highest Average Rating | **Bank A: 4.22 / 5** |
+| ⚠️ Lowest Average Rating | **Bank D: 3.55 / 5** |
+| 🔧 Largest Stability Complaint Cluster | **Bank D: 71 reviews** |
+| 🔀 Candidate Rating-Text Mismatches | **164 (6.56%)** |
+
+- **Customer Satisfaction:** Kruskal-Wallis permutation tests showed statistically significant differences in ratings and sentiment across cohorts (p = 0.0002), with Bank D the clearest outlier.
+- **Operational Friction:** Topic modelling (TF-IDF + NMF) on 508 low-star reviews surfaced recurring problems with login failures, device compatibility, slow loading and post-update regressions.
+- **Sample Awareness:** The low-star share fell from 47.13% in September to 20.02% in November, largely because the sample covers different cohorts in different months, so raw counts alone can mislead.
+
+**💡 Business Recommendations**
+
+- Adopt phased releases, regression testing and rollback procedures, with a proposed crash-free session target of 99.5% or higher.
+- Set authentication and transaction reliability guardrails, such as transaction success of 99.8% or higher.
+- Build a review-triage process for rating-text mismatches and monitor low-star share alongside raw complaint counts.
+
+*Proposed KPIs are project recommendations, not validated industry benchmarks.*
+
+**📦 Project Deliverables**
+
+- Automated Google Play review collection with request delays and hashed reviewer identifiers.
+- Four-table MySQL relational schema with SQL analytical queries and rollups.
+- VADER sentiment scoring, friction categorisation and statistical testing with confidence intervals.
+- Interactive four-tab Streamlit dashboard.
+- Findings report, business problem brief and executive presentation.
+
+<div align="center">
+
+<a href="https://sa-banking-sentiment-analysis.streamlit.app">
+  <img src="https://img.shields.io/badge/LIVE%20DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open the live Streamlit dashboard"/>
+</a>
+<a href="https://github.com/ImTshepi98/sa-banking-sentiment">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View project repository"/>
+</a>
+
+</div>
+
+---
+
 ## 🛠️ Technical Skills & Tools
 
 ### 🐍 Programming & Data Manipulation
@@ -114,9 +186,15 @@ Investigating customer purchasing behaviour, promotional effectiveness and loyal
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
 </p>
 
-`DAX` · `Power Query` · `KPI Development` · `Exploratory Data Analysis` · `Data Visualisation`
+`DAX` · `Power Query` · `KPI Development` · `Exploratory Data Analysis` · `Data Visualisation` · `Matplotlib`
+
+### 🧠 NLP & Statistical Analysis
+
+`VADER Sentiment Analysis` · `TF-IDF` · `Topic Modelling (NMF)` · `Kruskal-Wallis Permutation Tests` · `Bootstrap & Wilson Confidence Intervals`
 
 ### ☁️ Cloud & Development Tools
 
@@ -146,9 +224,9 @@ Investigating customer purchasing behaviour, promotional effectiveness and loyal
 
 ## 🌱 Currently Exploring
 
-- 📊 Developing end-to-end analytics projects using transactional and public-sector datasets.
-- 🧠 Improving statistical analysis, customer segmentation and data-driven decision-making.
-- 📈 Building executive-ready Power BI dashboards with effective KPI storytelling.
+- 📊 Developing end-to-end analytics projects using transactional, customer-feedback and public-sector datasets.
+- 🧠 Improving statistical analysis, NLP, customer segmentation and data-driven decision-making.
+- 📈 Building executive-ready Power BI and Streamlit dashboards with effective KPI storytelling.
 - ☁️ Expanding my cloud and data engineering knowledge.
 
 ---
