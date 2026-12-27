@@ -95,7 +95,7 @@ An end-to-end retail analytics project examining **3,900 transactions** to under
 
 ---
 
-### 🏦 [South African Mobile Banking Competitive Benchmarking](https://github.com/ImTshepi98/sa-banking-sentiment)
+### 🏦 [South African Mobile Banking: App Quality & Customer Feedback](https://github.com/ImTshepi98/sa-banking-sentiment)
 
 **Customer Review Analytics, Natural Language Processing & Statistical Analysis**
 
@@ -107,15 +107,21 @@ An end-to-end retail analytics project examining **3,900 transactions** to under
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
 </p>
 
-What can customer reviews reveal about the strengths and weaknesses of South Africa's mobile banking apps?
+What frustrates South African mobile banking users, which app updates trigger complaint spikes and how do banks compare over time?
 
-This project analyses **2,500 public Google Play reviews across five anonymised banking cohorts** to benchmark customer satisfaction, identify recurring app friction points and develop operational recommendations for a hypothetical challenger bank entering the South African market.
+This project analyses **100,000 public Google Play reviews across five anonymised bank groups** (`20,000` per bank, **November 2020 to December 2026**) paired with written review sentiment, including a **shared 5-bank overlap window** (`69,991` reviews, June 2024 to December 2026) for fair peer benchmarking.
 
 <div align="center">
 
 **📺 End-to-End Analytics Pipeline**
 
-<img src="https://raw.githubusercontent.com/ImTshepi98/sa-banking-sentiment/main/docs/images/project_outline.gif" width="100%" alt="Animated overview of the banking sentiment analytics pipeline"/>
+<img src="https://raw.githubusercontent.com/ImTshepi98/sa-banking-sentiment/main/docs/images/project_outline.gif" width="100%" alt="7-step end-to-end banking sentiment analytics pipeline"/>
+
+<br/><br/>
+
+**📊 Interactive Dashboard Walkthrough**
+
+<img src="https://raw.githubusercontent.com/ImTshepi98/sa-banking-sentiment/main/docs/images/22-streamlit-trends-and-goals.gif" width="100%" alt="Streamlit Trends and Goals interactive walkthrough"/>
 
 </div>
 
@@ -123,35 +129,38 @@ This project analyses **2,500 public Google Play reviews across five anonymised 
 
 | Metric | Finding |
 |:---|---:|
-| 💬 Reviews Analysed | **2,500 (5 cohorts × 500)** |
-| ⭐ Highest Average Rating | **Bank A: 4.22 / 5** |
-| ⚠️ Lowest Average Rating | **Bank D: 3.55 / 5** |
-| 🔧 Largest Stability Complaint Cluster | **Bank D: 71 reviews** |
-| 🔀 Candidate Rating-Text Mismatches | **164 (6.56%)** |
+| 💬 Reviews Analysed | **100,000 (5 cohorts × 20,000)** |
+| 📅 Shared 5-Bank Overlap Window | **69,991 reviews (Jun 2024 – Dec 2026)** |
+| ⭐ Highest Average Rating | **Bank E: 4.62 / 5 (5.35% 1-star)** |
+| ⚠️ Lowest Average Rating | **Bank D: 3.77 / 5 (23.02% 1-star)** |
+| 📉 Low Ratings (1 or 2 Stars) | **20.13% (20,132 reviews)** |
+| 🔧 Compound Stability + Security Complaints | **1,316 reviews** |
+| 🔀 Candidate Rating-Text Mismatches | **6,522 (6.52%)** |
+| ✅ Automated Quality Checks | **10 / 10 PASSED** |
 
 **What the analysis revealed:**
 
-- **Customer Satisfaction:** Kruskal-Wallis permutation testing identified statistically significant differences in ratings and sentiment across cohorts (p = 0.0002), with Bank D emerging as the clearest outlier.
-- **Operational Friction:** TF-IDF and Non-negative Matrix Factorisation (NMF) topic modelling on 508 low-star reviews surfaced recurring concerns involving login failures, device compatibility, slow loading and post-update regressions.
-- **Sample Composition:** The observed low-star review share declined from 47.13% in September to 20.02% in November. However, the monthly samples contain different cohort compositions, so this change should not be interpreted as a direct measure of improving customer satisfaction.
+- **Peer Benchmarking:** Nine of ten bank pairs differ significantly after Holm-Bonferroni correction. Only **Bank C (3.79 / 5)** vs **Bank D (3.77 / 5)** shows no statistically significant difference (`p = 0.9260`) across the full 100,000 reviews.
+- **Rating Polarisation & Release Spikes:** Nearly 1 in 4 reviews for Banks B, C and D is a 1-star rating (`21.8%` to `23.0%`), compared with `5.4%` for Bank E. Flagged app updates show complaint spikes reaching `67.3%`–`68.6%` low ratings (`v3.39.2`: `68.6%`, `v3.1.5`: `68.3%`, `v3.1.7`: `67.3%`).
+- **Compound Friction:** Multi-label analysis of 1- and 2-star reviews identified **`1,316` compound complaints** mentioning both **Stability & Updates** and **Cards & Security** in the same review (such as failing to sign in or receive security codes after an update).
+- **Hidden Complaints:** Across `6,522` flagged rating-text mismatches (`6.52%`), **`2,280` (`35.0%`)** give 4 or 5 stars with negative wording, while **`4,242` (`65.0%`)** give 1 or 2 stars with positive wording.
 
 **💡 Business Recommendations**
 
-- Introduce phased releases, regression testing and rollback procedures, with a proposed crash-free session target of at least 99.5%.
-- Establish authentication and transaction reliability guardrails, including a proposed transaction success target of at least 99.8%.
-- Implement a review-triage process for rating-text mismatches.
-- Monitor low-star review proportions alongside complaint volumes and recurring issue categories.
+- Roll out app updates gradually (`5% → 25% → 100%`) with pre-release testing and fast rollback plans (`< 30 min`), targeting app availability `>= 99.5%` and low ratings `<= 10%`.
+- Strengthen security-code delivery, error messages and self-service card controls, targeting payment success `>= 99.8%` and sign-in failures `< 1%`.
+- Triage flagged rating-text mismatches weekly within 5 business days (`rate <= 5%`) and complete the prepared 200-review manual tone validation sample.
+- Benchmark progression toward Bank A parity (`4.33`) and then Bank E (`4.62`), targeting an average rating of `>= 4.50`.
 
-*Proposed operational KPIs are project recommendations, not independently validated industry benchmarks.*
+*Proposed operational goals are project recommendations, not independently validated industry benchmarks. Manual tone validation has a prepared 200-review stratified sample and has not yet been completed.*
 
 **📦 Project Deliverables**
 
-- Automated Google Play review collection with request delays and hashed reviewer identifiers.
-- Four-table MySQL relational schema, SQL analytical queries and rollups.
-- VADER sentiment scoring and customer-friction categorisation.
-- Statistical testing and confidence interval analysis.
-- Interactive four-tab Streamlit dashboard.
-- Findings report, business problem brief and executive presentation.
+- Reproducible data pipeline with 10/10 automated quality checks (`src/validate_pipeline.py`).
+- Normalised 4-table MySQL relational schema, baseline rollups and advanced 100k SQL analytics (`sql/05_advanced_100k_analytics.sql`) using CTEs, `RANK`, `LAG`, rolling 3-month `AVG` and `SUM OVER`.
+- VADER sentiment scoring, multi-label complaint categorisation and Holm-Bonferroni post-hoc statistical testing.
+- Interactive **6-tab** Streamlit dashboard (`Executive Overview`, `Trends & Goals`, `Friction & Releases`, `Mismatched Reviews`, `Recommendations`, and `Review Explorer` with keyword search, mismatch-direction filter and CSV export).
+- Written findings report (PDF), business problem brief (PDF), 14-slide stakeholder presentation (`.pptx` and Markdown preview), data dictionary, methodology and advanced SQL guide.
 
 <div align="center">
 
@@ -188,7 +197,7 @@ This project analyses **2,500 public Google Play reviews across five anonymised 
 
 ### 🧠 NLP & Statistical Analysis
 
-`VADER Sentiment Analysis` · `TF-IDF` · `Topic Modelling (NMF)` · `Kruskal-Wallis Tests` · `Permutation Testing` · `Bootstrap Confidence Intervals` · `Wilson Confidence Intervals`
+`VADER Sentiment Analysis` · `Multi-Label Complaint Categorisation` · `TF-IDF` · `Topic Modelling (NMF)` · `Kruskal-Wallis Tests` · `Holm-Bonferroni Post-Hoc Tests` · `Permutation Testing` · `Bootstrap Confidence Intervals` · `Wilson Confidence Intervals`
 
 ### ☁️ Cloud & Development Tools
 
